@@ -1,0 +1,11 @@
+Class,Real,VAE,GAN
+T-shirt,0.1,0.102,0.0
+Trouser,0.1,0.053,0.0
+Pullover,0.1,0.046,1.0
+Dress,0.1,0.0835,0.0
+Coat,0.1,0.029,0.0
+Sandal,0.1,0.261,0.0
+Shirt,0.1,0.1115,0.0
+Sneaker,0.1,0.1095,0.0
+Bag,0.1,0.176,0.0
+Ankle boot,0.1,0.0285,0.0
